@@ -12,9 +12,7 @@ public class Livraria {
         clientes = new ArrayList<>();
     }
 
-    // ==========================
-    // LIVROS
-    // ==========================
+ 
 
     public void adicionarLivro(Livro livro) {
         livros.add(livro);
@@ -72,9 +70,7 @@ public class Livraria {
         }
     }
 
-    // ==========================
-    // CLIENTES
-    // ==========================
+   
 
     public void adicionarCliente(Cliente cliente) {
         clientes.add(cliente);
